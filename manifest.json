@@ -1,0 +1,18 @@
+{
+  "name": "Valdris Temporal-Spatial State System",
+  "id": "valdris-vtss",
+  "version": "1.0.0",
+  "author": "VTSS",
+  "description": "Tracks Valdris temporal-spatial state, parses narrative headers, and exposes time updates for other extensions.",
+  "js": [
+    "modules/calendar.js",
+    "modules/parser.js",
+    "modules/state.js",
+    "modules/subscribers.js",
+    "modules/ui.js",
+    "index.js"
+  ],
+  "css": ["style.css"],
+  "loading_order": 100,
+  "dependencies": []
+}

@@ -1,0 +1,54 @@
+.vtss-panel {
+  position: fixed;
+  top: 120px;
+  right: 32px;
+  width: 260px;
+  background: rgba(20, 24, 32, 0.95);
+  color: #e6e9f0;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 10px;
+  font-family: "Segoe UI", sans-serif;
+  z-index: 9999;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+.vtss-panel__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 12px;
+  font-weight: 600;
+  cursor: move;
+  background: rgba(28, 32, 44, 0.9);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+.vtss-panel__toggle {
+  background: transparent;
+  border: none;
+  color: inherit;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.vtss-panel__body {
+  padding: 10px 12px 12px;
+  display: grid;
+  gap: 6px;
+}
+
+.vtss-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+}
+
+.vtss-panel--collapsed .vtss-panel__body {
+  display: none;
+}
+
+.vtss-panel--dragging {
+  opacity: 0.85;
+}
